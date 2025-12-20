@@ -1,0 +1,8 @@
+*.o
+main.c
+test.c
+a.out
+
+flake.lock
+.direnv/
+.envrc
