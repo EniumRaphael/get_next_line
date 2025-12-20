@@ -26,7 +26,6 @@ char	*ft_get_next(char *str);
 char	*ft_get_line(char	*str);
 char	*ft_strjoin(char *s1, char *s2, int i, int j);
 size_t	ft_strlen(char const *str);
-char	*file_converted(int fd);
 char	*ft_free(char *str);
 char	*ft_check(char *memory, int fd);
 
