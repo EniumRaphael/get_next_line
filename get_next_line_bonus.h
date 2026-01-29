@@ -6,14 +6,19 @@
 /*   By: rparodi <marvin@42.fr>                     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/11/18 17:12:04 by rparodi           #+#    #+#             */
-/*   Updated: 2025/12/21 00:11:00 by rparodi          ###   ########.fr       */
+/*   Updated: 2026/01/29 14:24:48 by rparodi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef GET_NEXT_LINE_BONUS_H
 # define GET_NEXT_LINE_BONUS_H
+
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 420
+# endif
+
+# ifndef OPEN_MAX
+#  define OPEN_MAX 1024
 # endif
 
 # include <unistd.h>
